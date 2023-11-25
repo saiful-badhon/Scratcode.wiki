@@ -1,0 +1,7 @@
+Empowerment
+
+Community
+
+Excellence
+
+Innovation
