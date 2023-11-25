@@ -1,0 +1,3 @@
+The top priority should be the experiment related to "OKR: Enhance Placement Success Rate." This is crucial as it directly impacts the career prospects and satisfaction of your students, making it a high-priority OKR.
+
+By running a mock placement drive, you can assess the effectiveness of your placement cell and improve it based on the feedback and results. Once you have refined this process, you can focus on improving course completion rates and user acceptance, as students' successful placements will enhance the overall reputation of your platform.
