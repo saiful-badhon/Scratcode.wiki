@@ -4,7 +4,7 @@ https://drive.google.com/file/d/1Vat0uE3eGa9YJa1NTsphyRIPDxzkQz5U/view?usp=drive
 I am a sophomore CS major currently studying at CSU East Bay.
 
 Member 2: Krish Makwana
-https://trello.com/c/J1177J0w/13-item-1-d-teams
+https://ibb.co/F7NCk9r
 I'm a freshman Computer Science major at CSUEB.
 
 Member 3: Arsh Parmar
