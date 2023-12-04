@@ -14,6 +14,6 @@ I am a 3rd year CS Major. I currently work as a part-time front-end developer bu
 
 Member 4: XIWEN JIAN
 https://drive.google.com/file/d/16A133lvd7Cr2r6rICcezfbX7cwM9m0oO/view?usp=sharing
-I'm a freshman in Computer Science at CSUEB. 
+I'm a freshman in Computer Science at CSUEB. I don't think I'm a very capable person that needs to be led, but I am a person who accepts my "weaknesses" easily. I'm a good learner that allows me to learn from other people's strengths.
 
 
