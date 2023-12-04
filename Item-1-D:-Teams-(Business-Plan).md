@@ -5,15 +5,15 @@ I am a sophomore CS major currently studying at CSU East Bay.
 
 Member 2: Krish Makwana
 https://ibb.co/F7NCk9r
-I'm a freshman Computer Science major at CSUEB.
+My name is Krish Makwana. I’m a freshman student at CSUEB majoring in Computer Science. Being a freshman, I don’t honestly have any technical skills yet but my biggest strength is that I have very good communication skills and am good at generating new ideas.
 
 Member 3: Arsh Parmar
 https://i.postimg.cc/KcPcKpsh/IMG-0099.jpg
-I am a 3rd year CS Major. I currently work as a part-time front-end developer but plan to migrate to AI-related fields.
+I am a 3rd year CS Major. I currently work as a part-time front-end developer but plan to migrate to AI-related fields. Being a part-time front-end developer and a junior-year student, I have a strong programming and software engineering background.
 
 
 Member 4: XIWEN JIAN
 https://drive.google.com/file/d/16A133lvd7Cr2r6rICcezfbX7cwM9m0oO/view?usp=sharing
-I'm a freshman in Computer Science at CSUEB.
+I'm a freshman in Computer Science at CSUEB. 
 
 
