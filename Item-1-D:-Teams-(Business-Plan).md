@@ -1,7 +1,7 @@
 Member 1: Saiful Islam Badhon
 https://drive.google.com/file/d/1Vat0uE3eGa9YJa1NTsphyRIPDxzkQz5U/view?usp=drive_link
 
-I am a sophomore CS major currently studying at CSU East Bay.
+I am a sophomore CS major currently studying at CSU East Bay. I have the basics of coding and trying develop my skills day by day. I know how to work in a team, how to lead the team, and more importantly how to make everyone work in the team. I am really interest in AI field, as well as cyber security. 
 
 Member 2: Krish Makwana
 https://ibb.co/F7NCk9r
